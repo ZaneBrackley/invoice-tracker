@@ -16,16 +16,9 @@ function createWindow() {
       nodeIntegration: false
     }
   });
-
+  
   win.loadURL("http://localhost:5173");
 }
-
-ipcMain.on("resize-window", (event, { width, height }) => {
-  const win = BrowserWindow.getAllWindows()[0]; // assuming single window
-  if (win) {
-    win.setSize(width, height);
-  }
-});
 
 ipcMain.on("add-invoice", (event, invoice) => {
   const stmt = db.prepare(`

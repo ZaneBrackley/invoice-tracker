@@ -1,8 +1,13 @@
 const Database = require("better-sqlite3");
 const path = require("path");
+const { app } = require("electron");
 
-const db = new Database(path.join(__dirname, "database.db"));
+// Use userData folder for the database (writable)
+const dbPath = path.join(app.getPath("userData"), "database.db");
 
+const db = new Database(dbPath);
+
+// Create tables if they don't exist
 db.prepare(`
 CREATE TABLE IF NOT EXISTS companies (
     id INTEGER PRIMARY KEY AUTOINCREMENT,

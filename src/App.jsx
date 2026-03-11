@@ -190,9 +190,9 @@ function InvoiceApp() {
               <table border="1" cellPadding="5" style={{ borderCollapse: "collapse", width: "100%" }}>
                 <thead>
                   <tr>
-                    <th style={{ width: "10%" }}>Invoice #</th>
+                    <th style={{ width: "11%" }}>Invoice #</th>
                     <th style={{ width: "15%" }}>Company</th>
-                    <th style={{ width: "15%" }}>Date</th>
+                    <th style={{ width: "12%" }}>Date</th>
                     <th style={{ width: "10%" }}>Total</th>
                     <th style={{ width: "10%" }}>Super</th>
                     <th style={{ width: "10%" }}>Tax</th>
